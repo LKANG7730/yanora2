@@ -1,0 +1,41 @@
+{
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "name": "Full Name",
+    "loginTitle": "Welcome Back",
+    "registerTitle": "Create Account",
+    "loginSubtitle": "Sign in to your account",
+    "registerSubtitle": "Join us today",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "signUp": "Sign up",
+    "signIn": "Sign in",
+    "emailPlaceholder": "Enter your email",
+    "passwordPlaceholder": "Enter your password",
+    "namePlaceholder": "Enter your full name",
+    "emailRequired": "Email is required",
+    "emailInvalid": "Invalid email address",
+    "passwordRequired": "Password is required",
+    "passwordMin": "Password must be at least 8 characters",
+    "nameRequired": "Name is required",
+    "passwordMismatch": "Passwords do not match",
+    "loginError": "Invalid email or password",
+    "registerSuccess": "Account created successfully! Please check your email.",
+    "registerError": "Registration failed. Please try again."
+  },
+  "nav": {
+    "analysis": "Analysis",
+    "method": "Method",
+    "journey": "Solutions",
+    "cases": "Cases",
+    "doctors": "Doctors",
+    "login": "Login",
+    "bookAnalysis": "Book Analysis",
+    "menu": "Menu",
+    "menuSubtitle": "Understand before you change."
+  }
+}

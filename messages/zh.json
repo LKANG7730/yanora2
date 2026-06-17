@@ -1,0 +1,41 @@
+{
+  "auth": {
+    "login": "登录",
+    "register": "注册",
+    "email": "邮箱",
+    "password": "密码",
+    "confirmPassword": "确认密码",
+    "name": "姓名",
+    "loginTitle": "欢迎回来",
+    "registerTitle": "创建账号",
+    "loginSubtitle": "登录您的账号",
+    "registerSubtitle": "立即加入我们",
+    "noAccount": "还没有账号？",
+    "hasAccount": "已有账号？",
+    "signUp": "注册",
+    "signIn": "登录",
+    "emailPlaceholder": "请输入邮箱",
+    "passwordPlaceholder": "请输入密码",
+    "namePlaceholder": "请输入姓名",
+    "emailRequired": "邮箱不能为空",
+    "emailInvalid": "邮箱格式不正确",
+    "passwordRequired": "密码不能为空",
+    "passwordMin": "密码至少 8 位",
+    "nameRequired": "姓名不能为空",
+    "passwordMismatch": "两次密码不一致",
+    "loginError": "邮箱或密码错误",
+    "registerSuccess": "注册成功！请查收验证邮件。",
+    "registerError": "注册失败，请重试。"
+  },
+  "nav": {
+    "analysis": "分析",
+    "method": "方法",
+    "journey": "方案",
+    "cases": "案例",
+    "doctors": "医生",
+    "login": "登录",
+    "bookAnalysis": "预约分析",
+    "menu": "菜单",
+    "menuSubtitle": "改变之前，先理解自己。"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "auth": {
+    "login": "تسجيل الدخول",
+    "register": "إنشاء حساب",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "confirmPassword": "تأكيد كلمة المرور",
+    "name": "الاسم الكامل",
+    "loginTitle": "مرحباً بعودتك",
+    "registerTitle": "إنشاء حساب جديد",
+    "loginSubtitle": "سجل دخولك إلى حسابك",
+    "registerSubtitle": "انضم إلينا اليوم",
+    "noAccount": "ليس لديك حساب؟",
+    "hasAccount": "لديك حساب بالفعل؟",
+    "signUp": "إنشاء حساب",
+    "signIn": "تسجيل الدخول",
+    "emailPlaceholder": "أدخل بريدك الإلكتروني",
+    "passwordPlaceholder": "أدخل كلمة المرور",
+    "namePlaceholder": "أدخل اسمك الكامل",
+    "emailRequired": "البريد الإلكتروني مطلوب",
+    "emailInvalid": "عنوان البريد الإلكتروني غير صالح",
+    "passwordRequired": "كلمة المرور مطلوبة",
+    "passwordMin": "يجب أن تتكون كلمة المرور من 8 أحرف على الأقل",
+    "nameRequired": "الاسم مطلوب",
+    "passwordMismatch": "كلمتا المرور غير متطابقتين",
+    "loginError": "البريد الإلكتروني أو كلمة المرور غير صحيحة",
+    "registerSuccess": "تم إنشاء الحساب بنجاح! يرجى التحقق من بريدك الإلكتروني.",
+    "registerError": "فشل التسجيل. يرجى المحاولة مرة أخرى."
+  },
+  "nav": {
+    "analysis": "التحليل",
+    "method": "المنهج",
+    "journey": "الحلول",
+    "cases": "الحالات",
+    "doctors": "الأطباء",
+    "login": "الدخول",
+    "bookAnalysis": "احجز التحليل",
+    "menu": "القائمة",
+    "menuSubtitle": "افهم قبل أن تغير."
+  }
+}
